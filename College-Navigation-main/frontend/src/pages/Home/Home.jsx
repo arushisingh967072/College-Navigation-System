@@ -1,8 +1,10 @@
 import React, { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
+
 import im1 from "../../assets/im1.png";
 import im2 from "../../assets/im2.webp";
 import im3 from "../../assets/im3.png";
+
 import acad from "../../assets/acad.jpg";
 import eventt from "../../assets/eventt.jpg";
 import campus from "../../assets/campus.jpg";
@@ -13,12 +15,18 @@ import four from "../../assets/four.jpg";
 import fac from "../../assets/fac.jpg";
 import even from "../../assets/even.jpg";
 import loc from "../../assets/loc.jpg";
+
 import boxim1 from "../../assets/boxim1.jpg";
 import boxim2 from "../../assets/boxim2.jpg";
 import boxim3 from "../../assets/boxim3.jpg";
+import boxim4 from "../../assets/boxim4.png";
+import boxim5 from "../../assets/boxim5.png";
+import boxim6 from "../../assets/boxim6.png";
+
 import faculty from "../../assets/faculty.png";
 import location from "../../assets/location.png";
 import event from "../../assets/event.png";
+
 import Footer from "../../Components/Footer/footer";
 import "./home.css";
 
@@ -45,9 +53,10 @@ const Home = () => {
   // Hero Section Image Carousel
   useEffect(() => {
     const interval = setInterval(() => {
-      setCurrentHeroIndex((prevIndex) => (prevIndex + 1) % heroImages.length);
+      setCurrentHeroIndex(
+        (prevIndex) => (prevIndex + 1) % heroImages.length
+      );
     }, 3300);
-
     return () => clearInterval(interval);
   }, [heroImages.length]);
 
@@ -56,12 +65,16 @@ const Home = () => {
     const handleTyping = () => {
       const currentSentence = textSequence[textIndex];
       if (!isDeleting) {
-        setCurrentText((prev) => currentSentence.substring(0, prev.length + 1));
+        setCurrentText((prev) =>
+          currentSentence.substring(0, prev.length + 1)
+        );
         if (currentText === currentSentence) {
           setTimeout(() => setIsDeleting(true), 1000);
         }
       } else {
-        setCurrentText((prev) => currentSentence.substring(0, prev.length - 1));
+        setCurrentText((prev) =>
+          currentSentence.substring(0, prev.length - 1)
+        );
         if (currentText === "") {
           setIsDeleting(false);
           setTextIndex((prev) => (prev + 1) % textSequence.length);
@@ -70,7 +83,6 @@ const Home = () => {
     };
 
     const typingInterval = setInterval(handleTyping, 100);
-
     return () => clearInterval(typingInterval);
   }, [currentText, isDeleting, textSequence, textIndex]);
 
@@ -105,11 +117,12 @@ const Home = () => {
               College Campus
             </Link>
             <p className="box-description">
-              Discover our vibrant campus, where state-of-the-art facilities and
-              lush green spaces await you. Explore the campus map to find
+              Discover our vibrant campus, where state-of-the-art facilities
+              and lush green spaces await you. Explore the campus map to find
               libraries, labs, and recreational areas.
             </p>
           </div>
+
           <div className="box">
             <div className="circle-image-container">
               <img src={fac} alt="College Faculty" className="box-image" />
@@ -119,10 +132,11 @@ const Home = () => {
             </Link>
             <p className="box-description">
               Meet our dedicated faculty members who bring years of expertise
-              and passion to the classroom. They are committed to providing you
-              with a rich and rewarding academic experience.
+              and passion to the classroom. They are committed to providing
+              you with a rich and rewarding academic experience.
             </p>
           </div>
+
           <div className="box">
             <div className="circle-image-container">
               <img src={loc} alt="Track my location" className="box-image" />
@@ -135,6 +149,7 @@ const Home = () => {
               real-time, ensuring you never miss a class or event again.
             </p>
           </div>
+
           <div className="box">
             <div className="circle-image-container">
               <img src={even} alt="Events Scheduled" className="box-image" />
@@ -143,8 +158,9 @@ const Home = () => {
               Event Scheduled
             </Link>
             <p className="box-description">
-              Stay up to date with all the exciting events happening on campus.
-              From workshops to cultural fests, never miss out on the action.
+              Stay up to date with all the exciting events happening on
+              campus. From workshops to cultural fests, never miss out on the
+              action.
             </p>
           </div>
         </div>
@@ -168,7 +184,9 @@ const Home = () => {
           {carouselData.map((_, index) => (
             <div
               key={index}
-              className={`indicator ${carouselIndex === index ? "active" : ""}`}
+              className={`indicator ${
+                carouselIndex === index ? "active" : ""
+              }`}
               onClick={() => handleCarouselChange(index)}
             ></div>
           ))}
@@ -180,11 +198,7 @@ const Home = () => {
         <div className="box-row">
           <div className="box">
             <div className="circle-image-container hover-container">
-              <img
-                src={one}
-                alt="Explore Campus"
-                className="box-image hover-image"
-              />
+              <img src={one} alt="Explore Campus" className="box-image hover-image" />
               <div className="hover-overlay">
                 <p>
                   Our college emphasizes academic excellence with a focus on
@@ -196,13 +210,10 @@ const Home = () => {
               </div>
             </div>
           </div>
+
           <div className="box">
             <div className="circle-image-container hover-container">
-              <img
-                src={two}
-                alt="College Faculty"
-                className="box-image hover-image"
-              />
+              <img src={two} alt="College Faculty" className="box-image hover-image" />
               <div className="hover-overlay">
                 <p>
                   Our college promotes a strong sports culture, offering a wide
@@ -215,13 +226,10 @@ const Home = () => {
               </div>
             </div>
           </div>
+
           <div className="box">
             <div className="circle-image-container hover-container">
-              <img
-                src={three}
-                alt="Track my location"
-                className="box-image hover-image"
-              />
+              <img src={three} alt="Track my location" className="box-image hover-image" />
               <div className="hover-overlay">
                 <p>
                   Our college has consistently ranked among the top institutions
@@ -235,13 +243,10 @@ const Home = () => {
               </div>
             </div>
           </div>
+
           <div className="box">
             <div className="circle-image-container hover-container">
-              <img
-                src={four}
-                alt="Events Scheduled"
-                className="box-image hover-image"
-              />
+              <img src={four} alt="Events Scheduled" className="box-image hover-image" />
               <div className="hover-overlay">
                 <p>
                   The college offers a rigorous academic curriculum designed to
@@ -257,48 +262,49 @@ const Home = () => {
         </div>
       </div>
 
-     {/* Full-Width Grid Section */}
-<div className="full-width-grid">
-  {Array.from({ length: 6 }, (_, index) => {
-    let content;
-    let heading;
-    
-    // Define content and heading for the non-image boxes
-    if (index === 0) {
-      content = <img src={boxim1} alt={`Box ${index + 1}`} />;
-    } else if (index === 3) {
-      content = <img src={boxim2} alt={`Box ${index + 1}`} />;
-    } else if (index === 4) {
-      content = <img src={boxim3} alt={`Box ${index + 1}`} />;
-    } else {
-      heading = `Heading for Text Box ${index + 1}`;
-      content = `Content for Text Box ${index + 1}`;
-    }
+      {/* Full-Width Grid Section */}
+      <div className="full-width-grid">
+        {Array.from({ length: 6 }, (_, index) => {
+          let content;
+          let heading;
 
-    let className;
-    // Assign specific styles based on the content type
-    if (content === "Content for Text Box 3") className = "grid-box red";
-    else if (content === "Content for Text Box 6") className = "grid-box grey";
-    else if (index === 1 || index === 4) className = "grid-box grey";
-    else if (index === 3) className = "grid-box red";
-    else className = "grid-box image";
+          if (index === 0) {
+            content = <img src={boxim1} alt={`Box ${index + 1}`} />;
+          } else if (index === 1) {
+            content = <img src={boxim4} alt={`Box ${index + 1}`} />;
+          } else if (index === 2) {
+            content = <img src={boxim5} alt={`Box ${index + 1}`} />;
+          } else if (index === 3) {
+            content = <img src={boxim2} alt={`Box ${index + 1}`} />;
+          } else if (index === 4) {
+            content = <img src={boxim3} alt={`Box ${index + 1}`} />;
+          } else if (index === 5) {
+            content = <img src={boxim6} alt={`Box ${index + 1}`} />;
+          } else {
+            heading = `Heading for Text Box ${index + 1}`;
+            content = `Content for Text Box ${index + 1}`;
+          }
 
-    return (
-      <div key={index} className={className}>
-        {/* Render heading and content only for text boxes */}
-        {heading && (
-          <>
-            <h3>{heading}</h3>
-            <p>{content}</p>
-          </>
-        )}
-        {/* Render image for image boxes */}
-        {!heading && content}
+          let className;
+          if (content === "Content for Text Box 3") className = "grid-box red";
+          else if (content === "Content for Text Box 6") className = "grid-box grey";
+          else if (index === 1 || index === 4) className = "grid-box grey";
+          else if (index === 3) className = "grid-box red";
+          else className = "grid-box image";
+
+          return (
+            <div key={index} className={className}>
+              {heading && (
+                <>
+                  <h3>{heading}</h3>
+                  <p>{content}</p>
+                </>
+              )}
+              {!heading && content}
+            </div>
+          );
+        })}
       </div>
-    );
-  })}
-</div>
-
 
       <Footer />
     </div>

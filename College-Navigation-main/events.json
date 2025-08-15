@@ -20,7 +20,25 @@
   {
     "title": "Independence Day",
     "dateTime": { "$date": "2025-08-15T08:00:00Z" },
-    "location": "Adminstrative Block",
+    "location": "Administrative Block",
     "description": "Independence Day Celebration"
+  },
+  {
+    "title": "Gandhi Jayanti",
+    "dateTime": { "$date": "2025-10-02T08:00:00Z" },
+    "location": "Administrative Block",
+    "description": "Celebration of Gandhi Jayanti with prayer and flag hoisting"
+  },
+  {
+    "title": "Republic Day",
+    "dateTime": { "$date": "2025-01-26T08:00:00Z" },
+    "location": "Main Ground",
+    "description": "Republic Day celebration with parade and flag hoisting"
+  },
+  {
+    "title": "Diwali Fair",
+    "dateTime": { "$date": "2025-10-17T16:00:00Z" },
+    "location": "CS_IT Block",
+    "description": "Exciting Diwali fair with food stalls, games, and cultural performances"
   }
 ]
