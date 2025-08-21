@@ -7,8 +7,6 @@ Navigating a large college campus can be challenging for new students, parents, 
 - Real-time navigation  
 - Faculty directories  
 
-**Live Project:** 👉 [View Here](https://college-navigation-1.onrender.com/)
-
 ### What makes this project unique?
 - 🗺 **Interactive Campus Map** – See all buildings, hostels, sports fields, and key spots  
 - 🏢 **Indoor Navigation** – Find lecture rooms, labs, and faculty offices  
@@ -36,13 +34,18 @@ Navigating a large college campus can be challenging for new students, parents, 
 
 ### Backend Setup
 ```bash
-# Clone the repo
-git clone https://github.com/yourusername/college-navigation.git
-cd college-navigation/backend
+git clone https://github.com/arushisingh967072/College-Navigation-System.git
+
+# Backend Setup
+cd College-Navigation-System/backend
+npm install
+npm start
 
 # Install dependencies
 npm install
 
-# Start server
-npm start
+#Frontend Setup
+cd ../frontend
+npm install
+npm run dev
 
