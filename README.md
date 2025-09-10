@@ -1,32 +1,45 @@
 # 🎓 College Navigation System
 
 ## 🚀 Overview
-Navigating a large college campus can be challenging for new students, parents, and faculty. The **College Navigation System** makes it easy to find your way around with:
-
-- A 3D campus model  
-- Real-time navigation  
-- Faculty directories  
-
-### What makes this project unique?
-- 🗺 **Interactive Campus Map** – See all buildings, hostels, sports fields, and key spots  
-- 🏢 **Indoor Navigation** – Find lecture rooms, labs, and faculty offices  
-- 📍 **Real-Time Directions** – Step-by-step navigation across campus  
-- 🏫 **Building Info** – Details about each block and its facilities  
-- 👨‍🏫 **Faculty Directory** – Search faculty and locate offices instantly  
-- 🎮 **3D Visualization** – Immersive campus experience  
-- 🚀 **Smart AI Search** – Fuse.js powered intelligent suggestions  
+Navigating a large college campus can be a challenge for new students, parents, and faculty members.  
+The **College Navigation System** is designed to provide seamless **indoor and outdoor navigation** within the campus.  
+It includes a **3D model of the campus, real-time navigation, and faculty directories** to enhance the user experience.
 
 ---
 
-## ✨ Features
-- 🗺 Interactive Campus Map (Leaflet.js + Mapbox)  
-- 🔄 Indoor Navigation for precise room and office locations  
-- 🚶‍♂️ Live Routing across campus  
-- 🏢 3D Campus Model for realistic visualization  
-- 📌 Customizable Markers for libraries, hostels, and sports facilities  
-- 🔍 Smart Search for faculty, locations, and buildings  
-- 📅 Event Integration to display college events  
-- 📱 Mobile-Friendly UI for all devices  
+## 🌐 Live Demo  
+👉 [Check This Project Live](https://college-navigation-1.onrender.com/)
+
+---
+
+## ✨ Unique Highlights
+- 🗺 **Interactive Campus Map** – Explore all buildings, hostels, sports fields, and key locations  
+- 🏢 **Indoor Navigation** – Find lecture rooms, labs, and faculty offices  
+- 📍 **Real-Time Directions** – Step-by-step navigation across campus  
+- 🏫 **Building Information** – View details about each block and facilities  
+- 👨‍🏫 **Faculty Directory** – Search and locate faculty offices instantly  
+- 🎮 **3D Visualization** – Immersive campus experience  
+- 🤖 **Smart AI Search** – Intelligent suggestions powered by Fuse.js  
+
+---
+
+## 🔥 Features
+- 🗺 **Interactive Campus Map** (Leaflet.js + Mapbox)  
+- 🔄 **Indoor Navigation** for precise locations  
+- 🚶 **Live Routing** across campus  
+- 🏢 **3D Campus Model** for realistic visualization  
+- 📌 **Customizable Markers** for libraries, hostels, and sports facilities  
+- 🔍 **Smart Search** for faculty, locations, and buildings  
+- 📅 **Event Integration** to display upcoming college events  
+- 📱 **Responsive Design** (Mobile-friendly UI)  
+
+---
+
+## 🛠️ Tech Stack
+- **Frontend**: React.js, Vite, Tailwind CSS, Leaflet.js, Mapbox, Fuse.js  
+- **Backend**: Node.js, Express.js  
+- **Database**: MongoDB, Mongoose  
+- **Deployment**: Render (Backend), Netlify/Vercel (Frontend)  
 
 ---
 
